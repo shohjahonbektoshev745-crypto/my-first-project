@@ -1,0 +1,525 @@
+nav{
+    display:flex;
+    gap:30px;
+    padding-left: 100px;
+
+}
+.bosh{
+    color:blue;
+    border:none;
+    background-color:black;
+    border-radius: 14px;
+    height:50px;
+    position:relative;
+    top:10px;
+    border-bottom: 5px solid aqua;
+    border-left: 2.5px solid aqua;
+    border-right: 2.5px solid aqua;
+    border-top: 1px solid aqua;
+    transition: all 0.5s;
+}
+.bosh:hover{
+    background-color:antiquewhite;
+}
+body{
+    height:100%;
+    width:100%;
+    background-color:black;
+}
+.birinchi{
+    text-shadow: 2px 2px 5px rgb(62, 60, 63 red);;
+    color:white;
+    border:none;
+    background-color:black;
+    position: relative;
+    top:5px;
+    left:-60px;
+    border-radius: 10px;
+}
+.qidir{
+    height:36px ;
+    position:relative;
+    top:15px;
+    left:200px;
+    border-radius: 7px; 
+}
+.rasm{
+    width:50px;
+    height:50px;
+    border-radius:38px;
+    position: relative;
+    left:-85px;
+    top:5px;
+}
+.odam{
+    position: relative;
+    top:100px;
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+    background-color:black;
+    height:420px;
+    width: 260px;
+    left: 450px;
+    border-radius: 5px;
+}
+
+.boshi{
+    width: 100px;
+    height:100px;
+    background-color:white;
+    border-radius:100px;
+    margin: 6px;  
+    animation: BT 15s infinite;
+}
+@keyframes  BT{
+        0%{
+            background-color: blue;
+        }
+        5%{
+            background-color: blueviolet;
+        }
+        10%{
+            background-color:purple ;
+        }
+        15%{
+            background-color:aqua;
+        }
+        20%{
+            background-color: black;
+        }
+        25%{
+             background-color:bisque;
+        }
+        30%{
+             background-color:chartreuse;
+        }
+        35%{
+             background-color:chocolate;
+        }
+        40%{
+             background-color:cornflowerblue;
+        }
+        45%{
+             background-color:cyan;
+        }
+        50%{
+             background-color:darkgoldenrod;
+        }
+        55%{
+             background-color:darkred;
+        }
+        60%{
+             background-color:gray;
+        }
+        65%{
+             background-color:darkslategray;
+        }
+        70%{
+             background-color:dimgrey;
+        }
+        75%{
+             background-color:gold;
+        }
+        80%{
+             background-color:khaki;
+        }
+        85%{
+             background-color:goldenrod;
+        }
+        90%{
+             background-color:mediumturquoise;
+        }
+        95%{
+             background-color:lightcoral;
+        }
+        100%{
+             background-color:aliceblue;
+        }
+}
+.tana{
+    width:100px;
+    height:150px;
+    background-color:white;
+    border-radius: 10px;
+    animation: DT 15s infinite;
+}
+@keyframes  DT{
+        0%{
+            background-color: blue;
+        }
+        5%{
+            background-color: blueviolet;
+        }
+        10%{
+            background-color:purple ;
+        }
+        15%{
+            background-color:aqua;
+        }
+        20%{
+            background-color: black;
+        }
+        25%{
+             background-color:bisque;
+        }
+        30%{
+             background-color:chartreuse;
+        }
+        35%{
+             background-color:chocolate;
+        }
+        40%{
+             background-color:cornflowerblue;
+        }
+        45%{
+             background-color:cyan;
+        }
+        50%{
+             background-color:darkgoldenrod;
+        }
+        55%{
+             background-color:darkred;
+        }
+        60%{
+             background-color:gray;
+        }
+        65%{
+             background-color:darkslategray;
+        }
+        70%{
+             background-color:dimgrey;
+        }
+        75%{
+             background-color:gold;
+        }
+        80%{
+             background-color:khaki;
+        }
+        85%{
+             background-color:goldenrod;
+        }
+        90%{
+             background-color:mediumturquoise;
+        }
+        95%{
+             background-color:lightcoral;
+        }
+        100%{
+             background-color:aliceblue;
+        }
+}
+.ong{
+width:120px;
+height:20px;
+background-color:white;
+position:relative;
+left:-90px;
+top:80px;
+border-radius: 50px;
+animation: TT 15s infinite;
+transform:rotate(-60deg)
+}
+@keyframes  TT{
+        0%{
+            background-color: blue;
+        }
+        5%{
+            background-color: blueviolet;
+        }
+        10%{
+            background-color:purple ;
+        }
+        15%{
+            background-color:aqua;
+        }
+        20%{
+            background-color: black;
+        }
+        25%{
+             background-color:bisque;
+        }
+        30%{
+             background-color:chartreuse;
+        }
+        35%{
+             background-color:chocolate;
+        }
+        40%{
+             background-color:cornflowerblue;
+        }
+        45%{
+             background-color:cyan;
+        }
+        50%{
+             background-color:darkgoldenrod;
+        }
+        55%{
+             background-color:darkred;
+        }
+        60%{
+             background-color:gray;
+        }
+        65%{
+             background-color:darkslategray;
+        }
+        70%{
+             background-color:dimgrey;
+        }
+        75%{
+             background-color:gold;
+        }
+        80%{
+             background-color:khaki;
+        }
+        85%{
+             background-color:goldenrod;
+        }
+        90%{
+             background-color:mediumturquoise;
+        }
+        95%{
+             background-color:lightcoral;
+        }
+        100%{
+             background-color:aliceblue;
+        }
+}
+.chap{
+width:120px;
+height:20px;
+background-color:white;
+position:relative;
+left:92px;
+top:-190px;
+border-radius: 50px;
+animation:BB 15s infinite;
+transform:rotate(-60deg)
+}
+@keyframes  BB{
+        0%{
+            background-color: blue;
+        }
+        5%{
+            background-color: blueviolet;
+        }
+        10%{
+            background-color:purple ;
+        }
+        15%{
+            background-color:aqua;
+        }
+        20%{
+            background-color: black;
+        }
+        25%{
+             background-color:bisque;
+        }
+        30%{
+             background-color:chartreuse;
+        }
+        35%{
+             background-color:chocolate;
+        }
+        40%{
+             background-color:cornflowerblue;
+        }
+        45%{
+             background-color:cyan;
+        }
+        50%{
+             background-color:darkgoldenrod;
+        }
+        55%{
+             background-color:darkred;
+        }
+        60%{
+             background-color:gray;
+        }
+        65%{
+             background-color:darkslategray;
+        }
+        70%{
+             background-color:dimgrey;
+        }
+        75%{
+             background-color:gold;
+        }
+        80%{
+             background-color:khaki;
+        }
+        85%{
+             background-color:goldenrod;
+        }
+        90%{
+             background-color:mediumturquoise;
+        }
+        95%{
+             background-color:lightcoral;
+        }
+        100%{
+             background-color:aliceblue;
+        }
+}
+.onoyoq{
+width:120px;
+height:20px;
+background-color:white;
+position:relative;
+left:-30px;
+top:40px;
+border-radius: 50px;
+animation: KK 15s infinite;
+transform:rotate(-90deg)
+}
+@keyframes  KK{
+        0%{
+            background-color: blue;
+        }
+        5%{
+            background-color: blueviolet;
+        }
+        10%{
+            background-color:purple ;
+        }
+        15%{
+            background-color:aqua;
+        }
+        20%{
+            background-color: black;
+        }
+        25%{
+             background-color:bisque;
+        }
+        30%{
+             background-color:chartreuse;
+        }
+        35%{
+             background-color:chocolate;
+        }
+        40%{
+             background-color:cornflowerblue;
+        }
+        45%{
+             background-color:cyan;
+        }
+        50%{
+             background-color:darkgoldenrod;
+        }
+        55%{
+             background-color:darkred;
+        }
+        60%{
+             background-color:gray;
+        }
+        65%{
+             background-color:darkslategray;
+        }
+        70%{
+             background-color:dimgrey;
+        }
+        75%{
+             background-color:gold;
+        }
+        80%{
+             background-color:khaki;
+        }
+        85%{
+             background-color:goldenrod;
+        }
+        90%{
+             background-color:mediumturquoise;
+        }
+        95%{
+             background-color:lightcoral;
+        }
+        100%{
+             background-color:aliceblue;
+        }
+}
+.chaoyoq{
+width:120px;
+height:20px;
+background-color:white;
+position:relative;
+left:30px;
+top:21px;
+border-radius: 50px;
+animation: UU 15s infinite;
+transform:rotate(-90deg)
+}
+@keyframes  UU{
+        0%{
+            background-color: blue;
+        }
+        5%{
+            background-color: blueviolet;
+        }
+        10%{
+            background-color:purple ;
+        }
+        15%{
+            background-color:aqua;
+        }
+        20%{
+            background-color: black;
+        }
+        25%{
+             background-color:bisque;
+        }
+        30%{
+             background-color:chartreuse;
+        }
+        35%{
+             background-color:chocolate;
+        }
+        40%{
+             background-color:cornflowerblue;
+        }
+        45%{
+             background-color:cyan;
+        }
+        50%{
+             background-color:darkgoldenrod;
+        }
+        55%{
+             background-color:darkred;
+        }
+        60%{
+             background-color:gray;
+        }
+        65%{
+             background-color:darkslategray;
+        }
+        70%{
+             background-color:dimgrey;
+        }
+        75%{
+             background-color:gold;
+        }
+        80%{
+             background-color:khaki;
+        }
+        85%{
+             background-color:goldenrod;
+        }
+        90%{
+             background-color:mediumturquoise;
+        }
+        95%{
+             background-color:lightcoral;
+        }
+        100%{
+             background-color:aliceblue;
+        }
+}
+.butun{
+    display:flex;
+    color:white;
+    
+}
+.harakat{
+    position:relative;
+    top:120px;
+    text-padding: 5px;
+}
